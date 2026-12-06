@@ -1,15 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Library</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<body>
+  <body>
+    <form action="#" class="form">
+      <label for="">
+        title:
+        <input required id="title" name="title" type="text" />
+      </label>
+      <label for="author">
+        author:
+        <input required id="author" name="author" type="text" />
+      </label>
+      <label for="pages">
+        many pages:
+        <input required id="pages" name="pages" type="number" />
+      </label>
+      <label for="read">
+        is read?
+        <input id="read" name="read" type="checkbox" />
+      </label>
+      <label for="description">
+        description:
+        <textarea name="description" id="description"></textarea>
+      </label>
+      <button type="submit" class="addBtn">Add</button>
+    </form>
+    <div class="library"></div>
     <script src="script.js" type="text/javascript"></script>
-</body>
-
+  </body>
 </html>
