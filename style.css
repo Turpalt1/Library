@@ -58,14 +58,18 @@ body {
   background: none;
   cursor: pointer;
   font-weight: 500;
+  outline: none;
   color: #fff;
+}
+.addBtn:focus {
+  border: 2px solid #fff;
 }
 .library {
   padding: 32px;
   width: 70%;
   overflow: auto;
 }
-.library h2 {
+.library h1 {
   margin-bottom: 20px;
 }
 .cards {
@@ -104,6 +108,9 @@ body {
 .card-author {
   margin-bottom: 5px;
 }
+.card-pages {
+  margin-bottom: 5px;
+}
 .card-description {
   color: #8a8a8a;
   margin-bottom: 10px;
@@ -117,6 +124,9 @@ body {
   border-radius: 20px;
   cursor: pointer;
   outline: none;
+}
+.card__btns button:focus {
+  border: 2px solid #f0b429;
 }
 .card-delete {
   color: #fff;
@@ -138,4 +148,16 @@ body {
   height: 20px;
   border-radius: 4px;
   margin-bottom: 20px;
+}
+
+@media (max-width: 780px) {
+  .container {
+    flex-direction: column;
+    height: auto;
+  }
+  .library,
+  .card,
+  .sidebar {
+    width: 100%;
+  }
 }
