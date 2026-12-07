@@ -1,5 +1,5 @@
 const library = [];
-const domLibrary = document.querySelector(".library");
+const domLibrary = document.querySelector(".cards");
 const form = document.querySelector(".form");
 
 function createEl(tag, className, text) {
@@ -26,15 +26,15 @@ function renderLibrary() {
   library.forEach((book) => {
     const card = createEl("div", "card");
     card.dataset.id = book.id;
-    const cardTitle = createEl("p", "card-title", book.title);
-    const cardAuthor = createEl("p", "card-author", book.author);
+    const cardTitle = createEl("h3", "card-title", book.title);
+    const cardAuthor = createEl("h4", "card-author", book.author);
     const cardPages = createEl("p", "card-pages", book.pages + " pages");
     const cardDescription = createEl("p", "card-description", book.description);
     const cardBtns = createEl("div", "card__btns");
     const btnDelete = createEl("button", "card-delete", "Delete");
     const btnRead = createEl(
       "button",
-      "card-read",
+      book.read ? "card-read" : "card-read card-notread",
       book.read ? "Read" : "Not Read",
     );
     cardBtns.append(btnDelete, btnRead);

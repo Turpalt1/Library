@@ -3,3 +3,139 @@
   padding: 0;
   box-sizing: border-box;
 }
+.wrap {
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+  display: flex;
+  height: 100dvh;
+}
+.sidebar {
+  background-color: #1992d4;
+  width: 30%;
+  min-width: 200px;
+  padding: 32px;
+}
+.form {
+  color: #fff;
+}
+.form h2 {
+  margin-bottom: 20px;
+}
+.form label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+}
+.form input,
+.form textarea {
+  padding: 8px 16px;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  width: 100%;
+  border-bottom: 1px solid #e2e4e5;
+  margin-bottom: 10px;
+  background: none;
+  color: #fff;
+}
+.form textarea {
+  resize: none;
+}
+.form input:focus,
+.form textarea:focus {
+  border-bottom: 2px solid #fff;
+}
+.form input:focus[type="checkbox"] {
+  outline: 2px solid #fff;
+}
+.addBtn {
+  padding: 12px 32px;
+  border: 1px solid #e2e4e5;
+  border-radius: 4px;
+  background: none;
+  cursor: pointer;
+  font-weight: 500;
+  color: #fff;
+}
+.library {
+  padding: 32px;
+  width: 70%;
+  overflow: auto;
+}
+.library h2 {
+  margin-bottom: 20px;
+}
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.card {
+  width: calc(50% - 10px);
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 15px;
+  border-radius: 6px;
+  box-shadow: 0px 0px 10px #d3d7de;
+  background-color: #fff;
+  position: relative;
+  overflow: hidden;
+  color: #000;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #f0b429;
+  width: 5px;
+  height: 100%;
+}
+.card-title {
+  margin-bottom: 5px;
+  text-align: center;
+}
+.card-author {
+  margin-bottom: 5px;
+}
+.card-description {
+  color: #8a8a8a;
+  margin-bottom: 10px;
+}
+.card__btns {
+  align-self: flex-end;
+}
+.card__btns button {
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  outline: none;
+}
+.card-delete {
+  color: #fff;
+  background-color: #d43b3b;
+  border: none;
+}
+.card-read {
+  color: #fff;
+  margin-left: 10px;
+  background-color: #1992d4;
+  border: 1px solid #1992d4;
+}
+.card-notread {
+  color: #1992d4;
+  background-color: #fff;
+}
+#read {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
